@@ -1,32 +1,32 @@
 {
- "fetched_at": "2026-11-29T23:16:50.251Z",
- "runner": "46322242412",
+ "fetched_at": "2026-11-30T04:24:15.083Z",
+ "runner": "46352757632",
  "portale": [
   {
    "name": "elferspot-targa",
    "code": 200,
-   "size": 407191,
+   "size": 407278,
    "links": 41,
-   "treffer": 16
+   "treffer": 15
   },
   {
    "name": "elferspot-g",
    "code": 200,
-   "size": 412061,
+   "size": 412098,
    "links": 41,
-   "treffer": 30
+   "treffer": 31
   },
   {
    "name": "elferspot-f",
    "code": 200,
-   "size": 368925,
+   "size": 368779,
    "links": 8,
    "treffer": 6
   },
   {
    "name": "elferspot-964",
    "code": 200,
-   "size": 363131,
+   "size": 362953,
    "links": 4,
    "treffer": 4
   }
@@ -125,18 +125,6 @@
    "km": null,
    "country": "NL",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2026/09/04/dsc06250-scaled.jpg",
-   "snippet": "",
-   "filter": "targa"
-  },
-  {
-   "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-carrera-3-2-1988-6216179/",
-   "title": "Porsche 911 Carrera 3.2 (1988)",
-   "price_eur": null,
-   "ez": "1988",
-   "km": null,
-   "country": "BE",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/08/31/img_2625-scaled-kopie.jpg",
    "snippet": "",
    "filter": "targa"
   },
@@ -581,6 +569,18 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/p9121317-scaled.jpg",
+   "snippet": "",
+   "filter": "g"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-us-1983-5904790/",
+   "title": "Porsche 911 SC (1983)",
+   "price_eur": null,
+   "ez": "1983",
+   "km": null,
+   "country": "NL",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/04/15/dsc04025-scaled.jpg",
    "snippet": "",
    "filter": "g"
   },
