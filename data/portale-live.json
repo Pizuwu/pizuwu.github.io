@@ -1,32 +1,32 @@
 {
- "fetched_at": "2026-11-30T04:24:15.083Z",
- "runner": "46352757632",
+ "fetched_at": "2026-11-30T15:56:47.949Z",
+ "runner": "46455634586",
  "portale": [
   {
    "name": "elferspot-targa",
    "code": 200,
-   "size": 407278,
-   "links": 41,
-   "treffer": 15
+   "size": 406052,
+   "links": 40,
+   "treffer": 16
   },
   {
    "name": "elferspot-g",
    "code": 200,
-   "size": 412098,
+   "size": 412177,
    "links": 41,
    "treffer": 31
   },
   {
    "name": "elferspot-f",
    "code": 200,
-   "size": 368779,
+   "size": 368902,
    "links": 8,
-   "treffer": 6
+   "treffer": 5
   },
   {
    "name": "elferspot-964",
    "code": 200,
-   "size": 362953,
+   "size": 363023,
    "links": 4,
    "treffer": 4
   }
@@ -209,6 +209,18 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/dsc09818-800x532-1.jpg",
+   "snippet": "",
+   "filter": "targa"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-t-1972-2319078/",
+   "title": "Porsche 911 T (1972)",
+   "price_eur": null,
+   "ez": "1972",
+   "km": null,
+   "country": "DE",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2023/02/01/IMG_3115-3-scaled.jpeg",
    "snippet": "",
    "filter": "targa"
   },
@@ -641,18 +653,6 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2026/05/12/p1260011-1.jpg",
-   "snippet": "",
-   "filter": "f"
-  },
-  {
-   "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-t-1972-2319078/",
-   "title": "Porsche 911 T (1972)",
-   "price_eur": null,
-   "ez": "1972",
-   "km": null,
-   "country": "DE",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2023/02/01/IMG_3115-3-scaled.jpeg",
    "snippet": "",
    "filter": "f"
   },
