@@ -1,32 +1,32 @@
 {
- "fetched_at": "2026-12-10T07:48:44.546Z",
- "runner": "48498488556",
+ "fetched_at": "2026-12-11T00:56:03.785Z",
+ "runner": "48685508915",
  "portale": [
   {
    "name": "elferspot-targa",
    "code": 200,
-   "size": 406765,
+   "size": 406624,
    "links": 41,
-   "treffer": 16
+   "treffer": 15
   },
   {
    "name": "elferspot-g",
    "code": 200,
-   "size": 411760,
+   "size": 411577,
    "links": 41,
-   "treffer": 30
+   "treffer": 31
   },
   {
    "name": "elferspot-f",
    "code": 200,
-   "size": 372284,
+   "size": 372555,
    "links": 11,
    "treffer": 9
   },
   {
    "name": "elferspot-964",
    "code": 200,
-   "size": 362488,
+   "size": 362677,
    "links": 4,
    "treffer": 4
   }
@@ -53,18 +53,6 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2026/10/17/img_0515-scaled.jpeg",
-   "snippet": "",
-   "filter": "targa"
-  },
-  {
-   "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-us-1982-6333260/",
-   "title": "Porsche 911 SC (1982)",
-   "price_eur": null,
-   "ez": "1982",
-   "km": null,
-   "country": "CA",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/10/27/porsche-for-sale-on-elferspot-marktplatz_1-1-scaled.jpeg",
    "snippet": "",
    "filter": "targa"
   },
@@ -346,18 +334,6 @@
   },
   {
    "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-carrera-2-7-1975-6345502/",
-   "title": "Porsche 911 S (1975)",
-   "price_eur": null,
-   "ez": "1975",
-   "km": null,
-   "country": "DE",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/11/02/porsche-on-elferspot100.jpeg",
-   "snippet": "",
-   "filter": "g"
-  },
-  {
-   "src": "elferspot",
    "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-carrera-3-2-1983-5344485/",
    "title": "Porsche 911 Carrera 3.2 (1983)",
    "price_eur": null,
@@ -581,6 +557,30 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2025/11/03/dsc06654-1024x680-1.jpg",
+   "snippet": "",
+   "filter": "g"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-s-g-modell-1977-5546313/",
+   "title": "Porsche 911 S (1977)",
+   "price_eur": null,
+   "ez": "1977",
+   "km": null,
+   "country": "DE",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/p9121317-scaled.jpg",
+   "snippet": "",
+   "filter": "g"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-us-1983-5904790/",
+   "title": "Porsche 911 SC (1983)",
+   "price_eur": null,
+   "ez": "1983",
+   "km": null,
+   "country": "NL",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/04/15/dsc04025-scaled.jpg",
    "snippet": "",
    "filter": "g"
   },
