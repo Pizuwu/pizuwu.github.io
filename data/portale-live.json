@@ -1,37 +1,49 @@
 {
- "fetched_at": "2026-12-14T17:49:02.187Z",
- "runner": "49351881779",
+ "fetched_at": "2026-12-15T13:37:14.613Z",
+ "runner": "49552394491",
  "portale": [
   {
    "name": "elferspot-targa",
    "code": 200,
-   "size": 407010,
+   "size": 406657,
    "links": 41,
-   "treffer": 16
+   "treffer": 17
   },
   {
    "name": "elferspot-g",
    "code": 200,
-   "size": 411870,
+   "size": 411550,
    "links": 41,
-   "treffer": 29
+   "treffer": 28
   },
   {
    "name": "elferspot-f",
    "code": 200,
-   "size": 373779,
+   "size": 373747,
    "links": 12,
    "treffer": 10
   },
   {
    "name": "elferspot-964",
    "code": 200,
-   "size": 362827,
+   "size": 362886,
    "links": 4,
    "treffer": 4
   }
  ],
  "listings": [
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-1979-6426079/",
+   "title": "Porsche 911 SC (1979)",
+   "price_eur": null,
+   "ez": "1979",
+   "km": null,
+   "country": "NL",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/12/15/img_5478.jpg",
+   "snippet": "",
+   "filter": "targa"
+  },
   {
    "src": "elferspot",
    "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-1978-6419080/",
@@ -557,18 +569,6 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2025/11/03/dsc08232-1024x680-1.jpg",
-   "snippet": "",
-   "filter": "g"
-  },
-  {
-   "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-g-modell-1973-5545710/",
-   "title": "Porsche 911 (1973)",
-   "price_eur": null,
-   "ez": "1973",
-   "km": null,
-   "country": "DE",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/dsc07559-800x532-1.jpg",
    "snippet": "",
    "filter": "g"
   },
