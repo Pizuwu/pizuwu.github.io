@@ -1,32 +1,32 @@
 {
- "fetched_at": "2026-12-16T23:41:09.759Z",
- "runner": "49933557311",
+ "fetched_at": "2026-12-17T03:59:00.271Z",
+ "runner": "49971661443",
  "portale": [
   {
    "name": "elferspot-targa",
    "code": 200,
-   "size": 406755,
+   "size": 406818,
    "links": 41,
    "treffer": 17
   },
   {
    "name": "elferspot-g",
    "code": 200,
-   "size": 411584,
+   "size": 411609,
    "links": 41,
-   "treffer": 28
+   "treffer": 29
   },
   {
    "name": "elferspot-f",
    "code": 200,
-   "size": 373815,
+   "size": 373890,
    "links": 12,
    "treffer": 10
   },
   {
    "name": "elferspot-964",
    "code": 200,
-   "size": 362800,
+   "size": 362892,
    "links": 4,
    "treffer": 4
   }
@@ -53,18 +53,6 @@
    "km": null,
    "country": "BE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2026/12/11/874791.jpg",
-   "snippet": "",
-   "filter": "targa"
-  },
-  {
-   "src": "elferspot",
-   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-sc-1982-6419513/",
-   "title": "Porsche 911 SC (1982)",
-   "price_eur": null,
-   "ez": "1982",
-   "km": null,
-   "country": "BE",
-   "image": "https://cdn.elferspot.com/wp-content/uploads/2026/12/11/897831.jpg",
    "snippet": "",
    "filter": "targa"
   },
@@ -233,6 +221,18 @@
    "km": null,
    "country": "BE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2026/03/19/911-sc-targa-te-koop-porsche-2.jpeg",
+   "snippet": "",
+   "filter": "targa"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-g-modell-1977-5546519/",
+   "title": "Porsche 911 (1977)",
+   "price_eur": null,
+   "ez": "1977",
+   "km": null,
+   "country": "DE",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/dsc09818-800x532-1.jpg",
    "snippet": "",
    "filter": "targa"
   },
@@ -569,6 +569,18 @@
    "km": null,
    "country": "DE",
    "image": "https://cdn.elferspot.com/wp-content/uploads/2025/10/31/dsc07559-800x532-1.jpg",
+   "snippet": "",
+   "filter": "g"
+  },
+  {
+   "src": "elferspot",
+   "url": "https://www.elferspot.com/de/fahrzeug/porsche-911-carrera-3-2-us-1986-5554955/",
+   "title": "Porsche 911 Carrera 3.2 (1986)",
+   "price_eur": null,
+   "ez": "1986",
+   "km": null,
+   "country": "DE",
+   "image": "https://cdn.elferspot.com/wp-content/uploads/2025/11/03/dsc01299-1024x680-1.jpg",
    "snippet": "",
    "filter": "g"
   },
