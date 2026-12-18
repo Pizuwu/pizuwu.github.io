@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:17:23Z",
+ "updated_at": "2026-12-18T22:18:13Z",
  "items": {
   "2596807e4f89": {
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-2-5l-targa-automatik-1982-h-zulassung/3514392267-216-498",
@@ -25677,7 +25677,12 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-targa-1978-1988/3550410649-216-1396",
    "src": "kleinanzeigen",
    "first_seen": "2026-10-24",
-   "prices": [],
+   "prices": [
+    {
+     "d": "2026-12-18",
+     "p": 44250
+    }
+   ],
    "title": "suche porsche 911 targa 1978 1988",
    "last_seen": "2026-12-18",
    "vin": null,
@@ -29154,6 +29159,10 @@
     {
      "d": "2026-12-17",
      "p": 44890
+    },
+    {
+     "d": "2026-12-18",
+     "p": 44250
     }
    ],
    "title": "porsche 911 g modell sc",
@@ -31665,7 +31674,12 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-er-g-modell-oder-964-er-coup-/3582023874-216-4252",
    "src": "kleinanzeigen",
    "first_seen": "2026-11-25",
-   "prices": [],
+   "prices": [
+    {
+     "d": "2026-12-18",
+     "p": 44250
+    }
+   ],
    "title": "suche porsche 911 er g modell oder 964 er coup",
    "last_seen": "2026-12-18",
    "vin": null,
@@ -33110,10 +33124,14 @@
     {
      "d": "2026-12-15",
      "p": 32555
+    },
+    {
+     "d": "2026-12-18",
+     "p": 32549
     }
    ],
    "title": "porsche 911 997 carrera s automatik bbs gt3 gt2 turbo 991 992 top",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "vin": null,
    "ez": "12/2004",
    "km": 159127,
@@ -35432,6 +35450,23 @@
    "vin": null,
    "ez": "12/2018",
    "km": 58000,
+   "ps": null
+  },
+  "75fdad156d5a": {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-4s-cabrio-handschalter-weihnachtspreis-/3561239801-216-2140",
+   "src": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "prices": [
+    {
+     "d": "2026-12-18",
+     "p": 48000
+    }
+   ],
+   "title": "porsche 911 carrera 4s cabrio handschalter weihnachtspreis",
+   "last_seen": "2026-12-18",
+   "vin": null,
+   "ez": "03/2006",
+   "km": 132000,
    "ps": null
   }
  }
