@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:33:01Z",
+ "updated_at": "2026-12-30T15:31:01Z",
  "items": {
   "2596807e4f89": {
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-2-5l-targa-automatik-1982-h-zulassung/3514392267-216-498",
@@ -31672,7 +31672,12 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/luftgekuehlter-porsche-911-gesucht-930-964-993/3581710223-216-7862",
    "src": "kleinanzeigen",
    "first_seen": "2026-11-24",
-   "prices": [],
+   "prices": [
+    {
+     "d": "2026-12-30",
+     "p": 12345
+    }
+   ],
    "title": "luftgekuehlter porsche 911 gesucht 930 964 993",
    "last_seen": "2026-12-30",
    "vin": null,
@@ -37169,6 +37174,74 @@
    "vin": null,
    "ez": "12/2025",
    "km": 2025,
+   "ps": null
+  },
+  "915113263f46": {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-targa-2-5-kristallgruen-h-kennzeichen-tuev-faehrt/3611067599-216-1158",
+   "src": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "prices": [
+    {
+     "d": "2026-12-30",
+     "p": 14900
+    }
+   ],
+   "title": "porsche 944 targa 2 5 kristallgruen h kennzeichen tuev faehrt",
+   "last_seen": "2026-12-30",
+   "vin": null,
+   "ez": "11/1985",
+   "km": 222000,
+   "ps": null
+  },
+  "19ff6f29a3a9": {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-964-carrera-4-blaumetalic-1990/3611452438-216-20185",
+   "src": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "prices": [
+    {
+     "d": "2026-12-30",
+     "p": 12345
+    }
+   ],
+   "title": "suche 964 carrera 4 blaumetalic 1990",
+   "last_seen": "2026-12-30",
+   "vin": null,
+   "ez": "06/1990",
+   "km": 200000,
+   "ps": null
+  },
+  "4685ff71f37b": {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-liebhaber-sucht-911er-als-964-oder-993/3611171019-216-6021",
+   "src": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "prices": [
+    {
+     "d": "2026-12-30",
+     "p": 9993
+    }
+   ],
+   "title": "porsche liebhaber sucht 911er als 964 oder 993",
+   "last_seen": "2026-12-30",
+   "vin": null,
+   "ez": "01/1990",
+   "km": 99999,
+   "ps": null
+  },
+  "35e606048dc1": {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/pensionaer-sucht-einen-porsche-993-996-facelift-oder-einen-997/3595725132-216-1797",
+   "src": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "prices": [
+    {
+     "d": "2026-12-30",
+     "p": 11997
+    }
+   ],
+   "title": "pensionaer sucht einen porsche 993 996 facelift oder einen 997",
+   "last_seen": "2026-12-30",
+   "vin": null,
+   "ez": "08/2005",
+   "km": 180000,
    "ps": null
   }
  }
