@@ -1,6 +1,6 @@
 {
- "fetched_at": "2027-01-01T03:30:58.547Z",
- "runner": "53082529095",
+ "fetched_at": "2027-01-01T11:59:09.826Z",
+ "runner": "53135253851",
  "queries": [
   {
    "q": "porsche-targa",
@@ -12,7 +12,7 @@
    "q": "porsche-targa#2",
    "code": 200,
    "blocked": false,
-   "count": 19
+   "count": 20
   },
   {
    "q": "porsche-targa#3",
@@ -72,13 +72,13 @@
    "q": "porsche-oldtimer#2",
    "code": 200,
    "blocked": false,
-   "count": 10
+   "count": 18
   },
   {
    "q": "porsche-oldtimer#3",
    "code": 200,
    "blocked": false,
-   "count": 7
+   "count": 18
   },
   {
    "q": "porsche-964",
@@ -90,7 +90,7 @@
    "q": "porsche-912",
    "code": 200,
    "blocked": false,
-   "count": 4
+   "count": 3
   },
   {
    "q": "porsche-elfer",
@@ -102,7 +102,7 @@
    "q": "porsche-911er",
    "code": 200,
    "blocked": false,
-   "count": 18
+   "count": 19
   },
   {
    "q": "porsche-carrera-3-2",
@@ -114,7 +114,7 @@
    "q": "porsche-carrera-3-2#2",
    "code": 200,
    "blocked": false,
-   "count": 25
+   "count": 26
   },
   {
    "q": "porsche-carrera-3-2#3",
@@ -138,13 +138,13 @@
    "q": "porsche-911#2",
    "code": 200,
    "blocked": false,
-   "count": 24
+   "count": 23
   },
   {
    "q": "porsche-911#3",
    "code": 200,
    "blocked": false,
-   "count": 23
+   "count": 22
   },
   {
    "q": "porshe",
@@ -222,25 +222,25 @@
    "q": "vb:porsche-911-targa",
    "code": 200,
    "blocked": false,
-   "count": 7
+   "count": 8
   },
   {
    "q": "vb:porsche-911-targa#2",
    "code": 200,
    "blocked": false,
-   "count": 7
+   "count": 6
   },
   {
    "q": "vb:porsche-911",
    "code": 200,
    "blocked": false,
-   "count": 7
+   "count": 9
   },
   {
    "q": "vb:porsche-911#2",
    "code": 200,
    "blocked": false,
-   "count": 3
+   "count": 9
   },
   {
    "q": "vb:porsche-g-modell",
@@ -258,13 +258,13 @@
    "q": "vb:porsche-912",
    "code": 200,
    "blocked": false,
-   "count": 9
+   "count": 7
   },
   {
    "q": "vb:porsche-912#2",
    "code": 200,
    "blocked": false,
-   "count": 10
+   "count": 8
   },
   {
    "q": "vb:porsche-964",
@@ -331,6 +331,19 @@
    "posted": "28.09.2026",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-targa-turbo-look-projekt/3525854989-216-8139"
+  },
+  {
+   "id": "3612501957",
+   "query": "porsche-targa",
+   "title": "porsche 914targa 2 0 brd h zulassung 3 sitze ats alufelgen tuev",
+   "price_eur": 29914,
+   "vb": true,
+   "km": 75000,
+   "ez": "03/1973",
+   "location": "33100 Paderborn",
+   "posted": "Heute, 11:37",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-914targa-2-0-brd-h-zulassung-3-sitze-ats-alufelgen-tuev/3612501957-216-2164"
   },
   {
    "id": "3612312123",
@@ -710,8 +723,60 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-targa/3575167750-216-4447"
   },
   {
+   "id": "3572464819",
+   "query": "porsche-targa",
+   "title": "porsche 924 targa baujahr 1978 oesterreichische papiere",
+   "price_eur": 8000,
+   "vb": true,
+   "km": 999999,
+   "ez": "06/1978",
+   "location": "75223 Niefern-Öschelbronn",
+   "posted": "15.11.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-924-targa-baujahr-1978-oesterreichische-papiere/3572464819-216-8432"
+  },
+  {
+   "id": "3571627656",
+   "query": "porsche-targa",
+   "title": "porsche 944 2 5 targa 1983 97 000 km",
+   "price_eur": 13500,
+   "vb": false,
+   "km": 97000,
+   "ez": "01/1983",
+   "location": "15230 Frankfurt (Oder)",
+   "posted": "14.11.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-2-5-targa-1983-97-000-km/3571627656-216-7956"
+  },
+  {
+   "id": "3571218154",
+   "query": "porsche-targa",
+   "title": "porsche 992 targa oder cabrio gesucht",
+   "price_eur": null,
+   "vb": true,
+   "km": 120000,
+   "ez": "01/2020",
+   "location": "46459 Rees",
+   "posted": "14.11.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-992-targa-oder-cabrio-gesucht/3571218154-216-1389"
+  },
+  {
+   "id": "3559824130",
+   "query": "porsche-targa",
+   "title": "porsche 944 targa 2 5 kristallgruen h kennzeichen tuev faehrt",
+   "price_eur": 14600,
+   "vb": true,
+   "km": 222000,
+   "ez": "11/1985",
+   "location": "50321 Brühl",
+   "posted": "02.11.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-targa-2-5-kristallgruen-h-kennzeichen-tuev-faehrt/3559824130-216-1158"
+  },
+  {
    "id": "3559684431",
-   "query": "porsche-911-targa",
+   "query": "porsche-targa",
    "title": "porsche 911 targa 3 6l revidiert top motor garantiert",
    "price_eur": 19995,
    "vb": false,
@@ -721,6 +786,45 @@
    "posted": "02.11.2026",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-targa-3-6l-revidiert-top-motor-garantiert-/3559684431-216-4662"
+  },
+  {
+   "id": "3548383849",
+   "query": "porsche-targa",
+   "title": "porsche 944 targa 1984 h kennzeichen",
+   "price_eur": 13000,
+   "vb": true,
+   "km": 200000,
+   "ez": "11/1984",
+   "location": "24229 Schwedeneck",
+   "posted": "22.10.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-targa-1984-h-kennzeichen/3548383849-216-17470"
+  },
+  {
+   "id": "3522835798",
+   "query": "porsche-targa",
+   "title": "porsche 924s targa top zustand",
+   "price_eur": 17900,
+   "vb": false,
+   "km": 103000,
+   "ez": "05/1986",
+   "location": "32051 Herford",
+   "posted": "25.09.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-924s-targa-top-zustand-/3522835798-216-1835"
+  },
+  {
+   "id": "3471836263",
+   "query": "porsche-targa",
+   "title": "porsche 914 4 2 0 targa sonnengelb rostfrei aus 1974",
+   "price_eur": 19900,
+   "vb": false,
+   "km": 100060,
+   "ez": "05/1974",
+   "location": "70376 Bad Cannstatt",
+   "posted": "30.07.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-914-4-2-0-targa-sonnengelb-rostfrei-aus-1974/3471836263-216-20323"
   },
   {
    "id": "3607944721",
@@ -827,6 +931,32 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-914-2-0-100ps-oldtimer-bahiarot-historie/3472131380-216-1670"
   },
   {
+   "id": "3612502257",
+   "query": "porsche-oldtimer",
+   "title": "suche porsche 911 oldtimer auch scheune restaurierungsobjekt",
+   "price_eur": null,
+   "vb": true,
+   "km": 911,
+   "ez": "01/1911",
+   "location": "94255 Böbrach",
+   "posted": "Heute, 11:38",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-oldtimer-auch-scheune-restaurierungsobjekt/3612502257-216-6000"
+  },
+  {
+   "id": "3612452770",
+   "query": "porsche-oldtimer",
+   "title": "porsche 928 oldtimer mit h kennzeichen platin metallik",
+   "price_eur": 17500,
+   "vb": true,
+   "km": 999,
+   "ez": "07/1982",
+   "location": "51588 Nümbrecht",
+   "posted": "Heute, 10:15",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-928-oldtimer-mit-h-kennzeichen-platin-metallik/3612452770-216-1526"
+  },
+  {
    "id": "3606899567",
    "query": "porsche-oldtimer",
    "title": "porsche 928 s4 automatik oldtimer",
@@ -905,19 +1035,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-turbo-strosek-oldtimer/3593468389-216-7044"
   },
   {
-   "id": "3458517271",
-   "query": "porsche-oldtimer",
-   "title": "porsche 912 swb wie urelfer 911 oldtimer",
-   "price_eur": 41900,
-   "vb": false,
-   "km": 74800,
-   "ez": "03/1967",
-   "location": "80939 Schwabing-Freimann",
-   "posted": "17.07.2026",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-912-swb-wie-urelfer-911-oldtimer/3458517271-216-6450"
-  },
-  {
    "id": "3370028084",
    "query": "porsche-oldtimer",
    "title": "porsche 944 s breitbau gcs bennemann bbs h kennzeichen",
@@ -994,19 +1111,6 @@
    "posted": "12.11.2026",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944-s2/3511001819-216-3289"
-  },
-  {
-   "id": "3560321626",
-   "query": "porsche-oldtimer",
-   "title": "porsche 928 oldtimer mit h kennzeichen platin metallik",
-   "price_eur": 17500,
-   "vb": true,
-   "km": 999,
-   "ez": "07/1982",
-   "location": "51588 Nümbrecht",
-   "posted": "03.11.2026",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-928-oldtimer-mit-h-kennzeichen-platin-metallik/3560321626-216-1526"
   },
   {
    "id": "3539516408",
@@ -1178,17 +1282,17 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-924-martini-weltmeisterschaft-mit-h/3214155260-216-1629"
   },
   {
-   "id": "3604620190",
+   "id": "3604615097",
    "query": "porsche-964",
-   "title": "porsche 930 turbo 911 991 992 carrera s g model 964 993",
+   "title": "suche porsche 911 997 996 964 993 carrera turbo 4s gt2 gt3",
    "price_eur": null,
    "vb": true,
-   "km": 0,
-   "ez": "05/2022",
+   "km": 9999,
+   "ez": "01/2008",
    "location": "55286 Wörrstadt",
    "posted": "",
    "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-930-turbo-911-991-992-carrera-s-g-model-964-993/3604620190-216-5060"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-997-996-964-993-carrera-turbo-4s-gt2-gt3/3604615097-216-5060"
   },
   {
    "id": "3519601554",
@@ -1230,17 +1334,17 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-997-991-992-993-964-carrera-gts-gt3-turbo/3610872471-216-3032"
   },
   {
-   "id": "3604615097",
+   "id": "3604620190",
    "query": "porsche-964",
-   "title": "suche porsche 911 997 996 964 993 carrera turbo 4s gt2 gt3",
+   "title": "porsche 930 turbo 911 991 992 carrera s g model 964 993",
    "price_eur": null,
    "vb": true,
-   "km": 9999,
-   "ez": "01/2008",
+   "km": 0,
+   "ez": "05/2022",
    "location": "55286 Wörrstadt",
    "posted": "27.12.2026",
    "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-porsche-911-997-996-964-993-carrera-turbo-4s-gt2-gt3/3604615097-216-5060"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-930-turbo-911-991-992-carrera-s-g-model-964-993/3604620190-216-5060"
   },
   {
    "id": "3606909533",
@@ -1485,7 +1589,7 @@
    "km": 36500,
    "ez": "07/2003",
    "location": "67278 Bockenheim an der Weinstraße",
-   "posted": "29.12.2026",
+   "posted": "Heute, 12:02",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-996-carrera-coupe-temp-led-8-fach/3590702700-216-5199"
   },
@@ -1501,6 +1605,45 @@
    "posted": "22.12.2026",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-carrera-coupe-us-import-tuev-neu/3606082387-216-112"
+  },
+  {
+   "id": "3604853319",
+   "query": "porsche-carrera-3-2",
+   "title": "porsche 911 carrera coupe 996",
+   "price_eur": 36990,
+   "vb": false,
+   "km": 55460,
+   "ez": "04/2000",
+   "location": "58332 Schwelm",
+   "posted": "Heute, 11:02",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-coupe-996-/3604853319-216-1558"
+  },
+  {
+   "id": "3561239801",
+   "query": "porsche-carrera-3-2",
+   "title": "porsche 911 carrera 4s cabrio handschalter weihnachtspreis",
+   "price_eur": 48000,
+   "vb": false,
+   "km": 132000,
+   "ez": "03/2006",
+   "location": "47198 Homberg/Ruhrort/Baerl",
+   "posted": "Heute, 10:56",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-4s-cabrio-handschalter-weihnachtspreis-/3561239801-216-2140"
+  },
+  {
+   "id": "3563443115",
+   "query": "porsche-carrera-3-2",
+   "title": "porsche 924 carrera gt clone tausch opel kapit admiral diplomat",
+   "price_eur": 8000,
+   "vb": true,
+   "km": 57688,
+   "ez": "07/1979",
+   "location": "90599 Dietenhofen",
+   "posted": "Heute, 09:36",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-924-carrera-gt-clone-tausch-opel-kapit-admiral-diplomat-/3563443115-216-6098"
   },
   {
    "id": "3588968273",
@@ -1540,45 +1683,6 @@
    "posted": "Gestern, 15:18",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-996-youngtimer-tiptronic-86-297-km/3565188851-216-7446"
-  },
-  {
-   "id": "3604853319",
-   "query": "porsche-carrera-3-2",
-   "title": "porsche 911 carrera coupe 996",
-   "price_eur": 36990,
-   "vb": false,
-   "km": 55460,
-   "ez": "04/2000",
-   "location": "58332 Schwelm",
-   "posted": "Gestern, 11:02",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-coupe-996-/3604853319-216-1558"
-  },
-  {
-   "id": "3561239801",
-   "query": "porsche-carrera-3-2",
-   "title": "porsche 911 carrera 4s cabrio handschalter weihnachtspreis",
-   "price_eur": 48000,
-   "vb": false,
-   "km": 132000,
-   "ez": "03/2006",
-   "location": "47198 Homberg/Ruhrort/Baerl",
-   "posted": "Gestern, 10:56",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-4s-cabrio-handschalter-weihnachtspreis-/3561239801-216-2140"
-  },
-  {
-   "id": "3563443115",
-   "query": "porsche-carrera-3-2",
-   "title": "porsche 924 carrera gt clone tausch opel kapit admiral diplomat",
-   "price_eur": 8000,
-   "vb": true,
-   "km": 57688,
-   "ez": "07/1979",
-   "location": "90599 Dietenhofen",
-   "posted": "Gestern, 09:36",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-924-carrera-gt-clone-tausch-opel-kapit-admiral-diplomat-/3563443115-216-6098"
   },
   {
    "id": "3609865531",
@@ -1737,6 +1841,19 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-996-3-4-handschalter-coup-deutsches-fahrzeug/3607728636-216-1861"
   },
   {
+   "id": "3501324432",
+   "query": "porsche-carrera-3-2",
+   "title": "frohes neues jahr vielleicht mit diesem traum carrera",
+   "price_eur": 32400,
+   "vb": true,
+   "km": 146817,
+   "ez": "10/2002",
+   "location": "66280 Sulzbach (Saar)",
+   "posted": "",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/frohes-neues-jahr-vielleicht-mit-diesem-traum-carrera/3501324432-216-331"
+  },
+  {
    "id": "3605599669",
    "query": "porsche-carrera-3-2",
    "title": "porsche 996 carrera 4 911",
@@ -1867,19 +1984,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-carrera-911-997-coup-/3562694349-216-9469"
   },
   {
-   "id": "3587485460",
-   "query": "porsche-carrera-3-2",
-   "title": "porsche 996 911 carrera 4 tiptronik bestausstattung",
-   "price_eur": 29500,
-   "vb": false,
-   "km": 145000,
-   "ez": "08/2001",
-   "location": "66333 Völklingen",
-   "posted": "01.12.2026",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-996-911-carrera-4-tiptronik-bestausstattung/3587485460-216-310"
-  },
-  {
    "id": "3603224158",
    "query": "porsche-carrera-3-2",
    "title": "porsche 997 carrera s coupe bose schiebedach memory pasm",
@@ -1917,6 +2021,19 @@
    "posted": "15.12.2026",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-996-911-carrera-2-coupe-brd-top-klappe/3599919030-216-5666"
+  },
+  {
+   "id": "3587485460",
+   "query": "porsche-carrera-3-2",
+   "title": "porsche 996 911 carrera 4 tiptronik bestausstattung",
+   "price_eur": 29500,
+   "vb": false,
+   "km": 145000,
+   "ez": "08/2001",
+   "location": "66333 Völklingen",
+   "posted": "01.12.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-996-911-carrera-4-tiptronik-bestausstattung/3587485460-216-310"
   },
   {
    "id": "3584227247",
@@ -2010,19 +2127,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-944s2-carrera-gt-clubsport/3570532287-216-1326"
   },
   {
-   "id": "3569865618",
-   "query": "porsche-carrera-3-2",
-   "title": "porsche carrera 996 4 cabrio",
-   "price_eur": 27000,
-   "vb": true,
-   "km": 170000,
-   "ez": "04/2004",
-   "location": "71134 Aidlingen",
-   "posted": "13.11.2026",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-carrera-996-4-cabrio/3569865618-216-8996"
-  },
-  {
    "id": "3594119415",
    "query": "porsche-carrera-3-2",
    "title": "porsche 996 carrera coup",
@@ -2101,30 +2205,17 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-carrera-cabriolet-3-4-schalter-navi-shz/3562270924-216-1901"
   },
   {
-   "id": "3586414662",
+   "id": "3580297345",
    "query": "porsche-911",
-   "title": "porsche 911 996 carrera 4s coupe",
-   "price_eur": 34750,
-   "vb": false,
-   "km": 137000,
-   "ez": "04/2003",
-   "location": "24937 Flensburg",
-   "posted": "",
+   "title": "porsche 911 3 0 flatnose dp motorsport",
+   "price_eur": 39999,
+   "vb": true,
+   "km": 55139,
+   "ez": "01/1969",
+   "location": "86825 Bad Wörishofen",
+   "posted": "Heute, 12:36",
    "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-carrera-4s-coupe/3586414662-216-718"
-  },
-  {
-   "id": "3610719194",
-   "query": "porsche-911",
-   "title": "porsche 911 carrera 4 im originalen top zustand",
-   "price_eur": 24500,
-   "vb": false,
-   "km": 500,
-   "ez": "07/2000",
-   "location": "38116 Braunschweig",
-   "posted": "",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-carrera-4-im-originalen-top-zustand/3610719194-216-2452"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-3-0-flatnose-dp-motorsport/3580297345-216-7257"
   },
   {
    "id": "3542087361",
@@ -2138,6 +2229,19 @@
    "posted": "Heute, 02:18",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a8-s8-plus-605ps-tausch-porsche-911-panamera/3542087361-216-3520"
+  },
+  {
+   "id": "3586414662",
+   "query": "porsche-911",
+   "title": "porsche 911 996 carrera 4s coupe",
+   "price_eur": 34750,
+   "vb": false,
+   "km": 137000,
+   "ez": "04/2003",
+   "location": "24937 Flensburg",
+   "posted": "Heute, 00:06",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-carrera-4s-coupe/3586414662-216-718"
   },
   {
    "id": "3564762155",
@@ -2229,19 +2333,6 @@
    "posted": "Gestern, 13:04",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-gebraucht/3585519636-216-8083"
-  },
-  {
-   "id": "3580297345",
-   "query": "porsche-911",
-   "title": "porsche 911 3 0 flatnose dp motorsport",
-   "price_eur": 39999,
-   "vb": true,
-   "km": 55139,
-   "ez": "01/1969",
-   "location": "86825 Bad Wörishofen",
-   "posted": "Gestern, 12:36",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-3-0-flatnose-dp-motorsport/3580297345-216-7257"
   },
   {
    "id": "3598994228",
@@ -2413,6 +2504,19 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-996-2-manual/3597353464-216-11547"
   },
   {
+   "id": "3596492430",
+   "query": "porsche-911",
+   "title": "porsche 911 handgemaltes oelgemaelde 110x74 cm unikat",
+   "price_eur": 23000,
+   "vb": false,
+   "km": 0,
+   "ez": "04/1967",
+   "location": "22147 Hamburg Rahlstedt",
+   "posted": "11.12.2026",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-handgemaltes-oelgemaelde-110x74-cm-unikat/3596492430-216-9458"
+  },
+  {
    "id": "3590364003",
    "query": "porche",
    "title": "porche panamera",
@@ -2468,7 +2572,7 @@
    "id": "3610280254",
    "query": "porsche-targa",
    "title": "suche porsche 911 carrera 3 2 targa oder coup bj 1987 88",
-   "price_eur": 41900,
+   "price_eur": null,
    "vb": true,
    "km": 200000,
    "ez": "01/1986",
@@ -2504,43 +2608,108 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911e-targa-motor-generalueberholt-tausch-moeglich-/3574319779-216-8929"
   },
   {
-   "id": "3292887236",
+   "id": "3473307785",
    "query": "porsche-911",
-   "title": "ankauf suche porsche 911 964 993 f g modell turbo 356 sammlungen",
+   "title": "ankauf suche porsche 911 gt3 gt2 rs turbo 996 996 964 carrera g",
    "price_eur": null,
    "vb": true,
-   "km": 15000,
-   "ez": "01/1985",
-   "location": "69509 Mörlenbach",
-   "posted": "Gestern, 22:26",
+   "km": 99000,
+   "ez": "08/2002",
+   "location": "67551 Worms",
+   "posted": "",
    "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-964-993-f-g-modell-turbo-356-sammlungen/3292887236-216-8262"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-ankauf-suche-porsche-911-gt3-gt2-rs-turbo-996-996-964-carrera-g/3473307785-216-5197"
+  },
+  {
+   "id": "3393063624",
+   "query": "porsche-911",
+   "title": "ankauf suche porsche 911 f g 991 997 996 993 964 gt3 gt2 turbo rs",
+   "price_eur": null,
+   "vb": true,
+   "km": 190000,
+   "ez": "04/1993",
+   "location": "67551 Worms",
+   "posted": "Heute, 12:16",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-f-g-991-997-996-993-964-gt3-gt2-turbo-rs/3393063624-216-5197"
   },
   {
    "id": "3441296553",
-   "query": "porsche-g-modell",
+   "query": "porsche-911",
    "title": "ankauf suche porsche 911 f g modell 964 993 996 997 356 991 gt3",
    "price_eur": null,
    "vb": true,
    "km": 56955,
    "ez": "06/1999",
    "location": "69509 Mörlenbach",
-   "posted": "",
+   "posted": "Heute, 11:34",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-ankauf-suche-porsche-911-f-g-modell-964-993-996-997-356-991-gt3/3441296553-216-8262"
   },
   {
+   "id": "3612456615",
+   "query": "porsche-911",
+   "title": "porsche 911 992 1 carrera cabrio approved",
+   "price_eur": null,
+   "vb": true,
+   "km": 17500,
+   "ez": "03/2023",
+   "location": "35232 Dautphetal",
+   "posted": "Heute, 10:23",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-992-1-carrera-cabrio-approved/3612456615-216-12929"
+  },
+  {
+   "id": "3291719082",
+   "query": "porsche-911",
+   "title": "ankauf suche porsche 911 f g 991 992 997 996 993 964 912 turbo",
+   "price_eur": null,
+   "vb": true,
+   "km": 150000,
+   "ez": "01/1973",
+   "location": "69509 Mörlenbach",
+   "posted": "",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-f-g-991-992-997-996-993-964-912-turbo/3291719082-216-8262"
+  },
+  {
    "id": "3291774293",
-   "query": "porsche-g-modell",
+   "query": "porsche-911",
    "title": "ankauf suche porsche g f modell 911 930 964 993 996 997 turbo",
    "price_eur": null,
    "vb": true,
    "km": 85238,
    "ez": "01/1992",
    "location": "69509 Mörlenbach",
-   "posted": "",
+   "posted": "Heute, 08:32",
    "snippet": "",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-ankauf-suche-porsche-g-f-modell-911-930-964-993-996-997-turbo/3291774293-216-8262"
+  },
+  {
+   "id": "3343028339",
+   "query": "porsche-911",
+   "title": "suche porsche 911 turbo ankauf 993 964 930 996 997 991 g",
+   "price_eur": null,
+   "vb": true,
+   "km": 8852,
+   "ez": "03/1996",
+   "location": "69509 Mörlenbach",
+   "posted": "Heute, 08:28",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-suche-porsche-911-turbo-ankauf-993-964-930-996-997-991-g/3343028339-216-8262"
+  },
+  {
+   "id": "3292887236",
+   "query": "porsche-g-modell",
+   "title": "ankauf suche porsche 911 964 993 f g modell turbo 356 sammlungen",
+   "price_eur": null,
+   "vb": true,
+   "km": 15000,
+   "ez": "01/1985",
+   "location": "69509 Mörlenbach",
+   "posted": "",
+   "snippet": "",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-964-993-f-g-modell-turbo-356-sammlungen/3292887236-216-8262"
   },
   {
    "id": "3553760417",
@@ -2621,19 +2790,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-911-g-modell-sc/3566288878-216-6443"
   },
   {
-   "id": "3291719082",
-   "query": "porsche-912",
-   "title": "ankauf suche porsche 911 f g 991 992 997 996 993 964 912 turbo",
-   "price_eur": null,
-   "vb": true,
-   "km": 150000,
-   "ez": "01/1973",
-   "location": "69509 Mörlenbach",
-   "posted": "Gestern, 09:16",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-f-g-991-992-997-996-993-964-912-turbo/3291719082-216-8262"
-  },
-  {
    "id": "3607500402",
    "query": "porsche-912",
    "title": "suche porsche 912 bzw 911",
@@ -2686,43 +2842,17 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-f-modell-swb-912-6-2-7l-912-911-alu-eriba-puck/3565047526-216-6358"
   },
   {
-   "id": "3343028339",
+   "id": "3612555889",
    "query": "porsche-964",
-   "title": "suche porsche 911 turbo ankauf 993 964 930 996 997 991 g",
+   "title": "porsche 964 993 coup schalter suche",
    "price_eur": null,
    "vb": true,
-   "km": 8852,
-   "ez": "03/1996",
-   "location": "69509 Mörlenbach",
-   "posted": "",
+   "km": 999999,
+   "ez": "01/1989",
+   "location": "63691 Ranstadt",
+   "posted": "Heute, 12:39",
    "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-suche-porsche-911-turbo-ankauf-993-964-930-996-997-991-g/3343028339-216-8262"
-  },
-  {
-   "id": "3473307785",
-   "query": "porsche-964",
-   "title": "ankauf suche porsche 911 gt3 gt2 rs turbo 996 996 964 carrera g",
-   "price_eur": null,
-   "vb": true,
-   "km": 99000,
-   "ez": "08/2002",
-   "location": "67551 Worms",
-   "posted": "Gestern, 15:00",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-ankauf-suche-porsche-911-gt3-gt2-rs-turbo-996-996-964-carrera-g/3473307785-216-5197"
-  },
-  {
-   "id": "3393063624",
-   "query": "porsche-964",
-   "title": "ankauf suche porsche 911 f g 991 997 996 993 964 gt3 gt2 turbo rs",
-   "price_eur": null,
-   "vb": true,
-   "km": 190000,
-   "ez": "04/1993",
-   "location": "67551 Worms",
-   "posted": "Gestern, 12:16",
-   "snippet": "",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/ankauf-suche-porsche-911-f-g-991-997-996-993-964-gt3-gt2-turbo-rs/3393063624-216-5197"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-964-993-coup-schalter-suche/3612555889-216-4684"
   },
   {
    "id": "3609203255",
